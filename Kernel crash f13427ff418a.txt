@@ -1,0 +1,964 @@
+type: crash
+flags: dev options enabled
+
+isPrevious: true
+Build: google/mustang/mustang:16/BP4A.251205.006/2025121201:user/release-keys
+Hardware: mustang
+Revision: MP1.0
+Bootloader: deepspace-16.4-14378951
+Radio: g5400i-250908-251105-B-14386369,g5400i-250908-251105-B-14386369
+Kernel: Linux version 6.6.116-android15-8-g91416c60573c-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Wed Dec  3 15:51:19 UTC 2025
+
+[[TRUNCATED]]
+k state 0 (support_l1ss = 1)
+[  372.708666][ T1065] google-pcie 3c500000.pcie: Link down
+[  372.712811][ T1065]  power-domain-top-cluster: gs_domain_c4_set_state:157: C4 enabled
+[  372.752240][ T1065]  power-domain-top-cluster: gs_domain_c4_set_state:163: C4 disabled
+[  372.780733][ T1065] google-pcie 3c500000.pcie: Link up
+[  372.781706][ T1065] [13:13:01.454578][dhd][wlan]dhdpcie_resume_dev: Enter
+[  372.781769][ T1065] dhdpcie 0001:01:00.0: enabling device (0000 -> 0002)
+[  372.782626][ T1065] [13:13:01.455498][dhd][wlan]dhd_plat_l1ss_ctrl: Control L1ss RC side 1 
+[  372.782656][ T1065] [13:13:01.455529][dhd][wlan]dhd_pcie_l1ss_ctrl: Set aspm link state 1e (support_l1ss = 1)
+[  372.782817][ T1065] [13:13:01.455690][dhd][wlan]dhd_bus_dump_dar_registers: dar_clk_ctrl(0xa08:0x10040) dar_pwr_ctrl(0xa0c:0x10000) dar_intstat(0xa10:0x4000000)
+[  372.782854][ T1065] [13:13:01.455727][dhd][wlan]dhd_bus_dump_dar_registers: dar_errlog(0xa60:0x0) dar_erraddr(0xa64:0x0) dar_pcie_mbint(0xa68:0x0)
+[  372.796735][    C6] [13:13:01.469607][dhd][wlan]D2H_MB_DATA: D0 ACK
+[  372.833648][    C6] [13:13:01.506521][dhd][wlan]dhd_bus_handle_mb_data: Do not send DS-ACK, host_active_cnt is 1
+[  372.833665][    C6] [13:13:01.506540][dhd][wlan][Repeats 1 times]
+[  372.850464][ T1028] [13:13:01.523339][cfg80211][wlan] wl_update_ml_link_stat : num_rate 36
+[  372.887665][ T2778] [13:13:01.560539][cfg80211][wlan] wl_cfgvif_get_channel : [wlan0] freq:5180 width:1 chanspec:0xd826
+[  372.894996][ T1028] [13:13:01.567870][dhd][wlan]Supported feature_set 38dfb99ddf
+[  373.843727][ T1065] [13:13:02.516596][dhd][wlan]d3_inform:send
+[  373.843913][ T1065] [13:13:02.516784][dhd][wlan]MSI Mask=0xfffffffc
+[  373.844000][ T1065] [13:13:02.516871][dhd][wlan]MSI Status=0x000000
+[  373.844071][ T1065] [13:13:02.516942][dhd][wlan]ICD Status=0x002188
+[  373.864640][ T1065] [13:13:02.537502][dhd][wlan]d3ack_wait 995
+[  373.864803][ T1065] [13:13:02.537675][dhd][wlan]MSI Mask=0xfffffffc
+[  373.864873][ T1065] [13:13:02.537745][dhd][wlan]MSI Status=0x000000
+[  373.864930][ T1065] [13:13:02.537802][dhd][wlan]ICD Status=0x002188
+[  373.865057][ T1065] [13:13:02.537930][dhd][wlan]dhdpcie_suspend_dev: Enter
+[  373.865092][ T1065] [13:13:02.537965][dhd][wlan]dhd_plat_l1ss_ctrl: Control L1ss RC side 0 
+[  373.865123][ T1065] [13:13:02.537996][dhd][wlan]dhd_pcie_l1ss_ctrl: Set aspm link state 0 (support_l1ss = 1)
+[  373.892183][ T1065] google-pcie 3c500000.pcie: Link down
+[  373.893421][ T1065]  power-domain-top-cluster: gs_domain_c4_set_state:157: C4 enabled
+[  374.027900][ T5233] cs40l26 10-0043: Applying delay
+[  374.115413][  T503] type=1400 audit(1765717982.783:5077): avc:  denied  { read } for  comm="droid.bluetooth" name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=311 scontext=u:r:bluetooth:s0 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0
+[  374.116068][  T503] type=1400 audit(1765717982.787:5078): avc:  denied  { getattr } for  comm="droid.bluetooth" path="/apex/apex-info-list.xml" dev="tmpfs" ino=92 scontext=u:r:bluetooth:s0 tcontext=u:object_r:apex_info_file:s0 tclass=file permissive=0
+[  374.116183][  T503] logd: HexToBytes: Invalid characters: ", /
+[  374.224834][  T503] type=1400 audit(1765717982.895:5079): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=120 scontext=u:r:bluetooth:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+[  374.226381][  T503] type=1400 audit(1765717982.895:5080): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=120 scontext=u:r:bluetooth:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+[  374.227618][  T503] type=1400 audit(1765717982.895:5081): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=120 scontext=u:r:bluetooth:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+[  374.229154][  T503] type=1400 audit(1765717982.895:5082): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=120 scontext=u:r:bluetooth:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+[  374.230023][  T503] type=1400 audit(1765717982.895:5083): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=120 scontext=u:r:bluetooth:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+[  374.266452][ T1065]  power-domain-top-cluster: gs_domain_c4_set_state:163: C4 disabled
+[  374.296720][ T1065] google-pcie 3c500000.pcie: Link up
+[  374.298079][ T1065] [13:13:02.970948][dhd][wlan]dhdpcie_resume_dev: Enter
+[  374.298172][ T1065] dhdpcie 0001:01:00.0: enabling device (0000 -> 0002)
+[  374.298518][ T1065] [13:13:02.971388][dhd][wlan]dhd_plat_l1ss_ctrl: Control L1ss RC side 1 
+[  374.298776][ T1065] [13:13:02.971645][dhd][wlan]dhd_pcie_l1ss_ctrl: Set aspm link state 1e (support_l1ss = 1)
+[  374.299406][ T1065] [13:13:02.972277][dhd][wlan]dhd_bus_dump_dar_registers: dar_clk_ctrl(0xa08:0x10040) dar_pwr_ctrl(0xa0c:0x30000) dar_intstat(0xa10:0x4000000)
+[  374.299468][ T1065] [13:13:02.972339][dhd][wlan]dhd_bus_dump_dar_registers: dar_errlog(0xa60:0x0) dar_erraddr(0xa64:0x0) dar_pcie_mbint(0xa68:0x0)
+[  374.312537][    C6] [13:13:02.985409][dhd][wlan]D2H_MB_DATA: D0 ACK
+[  374.312767][    C6] [13:13:02.985642][dhd][wlan]dhd_prot_process_msgbuf_rxcpl:Rx: Wakeup Packet received
+[  374.384773][  T503] type=1400 audit(1765717983.051:5084): avc:  denied  { read } for  comm="binder:14014_2" name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=341 scontext=u:r:bluetooth:s0 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0
+[  374.386311][  T503] type=1400 audit(1765717983.051:5085): avc:  denied  { read } for  comm="binder:14014_2" name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=341 scontext=u:r:bluetooth:s0 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0
+[  374.814355][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.IBluetoothHci/default in device VINTF manifest.
+[  374.832947][ T1065] [13:13:03.505817][dhd][wlan]d3_inform:send
+[  374.833068][ T1065] [13:13:03.505938][dhd][wlan]MSI Mask=0xfffffffc
+[  374.833145][ T1065] [13:13:03.506015][dhd][wlan]MSI Status=0x000000
+[  374.833209][ T1065] [13:13:03.506080][dhd][wlan]ICD Status=0x002188
+[  374.852327][ T1065] [13:13:03.525190][dhd][wlan]d3ack_wait 995
+[  374.852478][ T1065] [13:13:03.525349][dhd][wlan]MSI Mask=0xfffffffc
+[  374.852888][ T1065] [13:13:03.525753][dhd][wlan]MSI Status=0x000000
+[  374.852993][ T1065] [13:13:03.525863][dhd][wlan]ICD Status=0x002188
+[  374.853172][ T1065] [13:13:03.526043][dhd][wlan]dhdpcie_suspend_dev: Enter
+[  374.853222][ T1065] [13:13:03.526093][dhd][wlan]dhd_plat_l1ss_ctrl: Control L1ss RC side 0 
+[  374.853264][ T1065] [13:13:03.526134][dhd][wlan]dhd_pcie_l1ss_ctrl: Set aspm link state 0 (support_l1ss = 1)
+[  374.855984][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.ranging.IBluetoothChannelSounding/default in device VINTF manifest.
+[  374.870348][ T1065] google-pcie 3c500000.pcie: Link down
+[  374.874058][ T1065]  power-domain-top-cluster: gs_domain_c4_set_state:157: C4 enabled
+[  374.893842][  T492] servicemanager: A service was removed when there are clients
+[  374.898033][    T1] init: Service 'ot-daemon' (pid 2655) exited with status 4 oneshot service took 1191.838989 seconds in background
+[  374.901306][    T1] init: Sending SIGKILL to service 'ot-daemon' (pid 2655) process group...
+[  374.904740][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1084/pid_2655
+[  374.908983][  T492] servicemanager: Caller(pid=1542,uid=1000,sid=u:r:system_server:s0) Since 'ot_daemon' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  374.913303][    T1] init: starting service 'ot-daemon'...
+[  374.917999][    T1] init: Created socket '/dev/socket/ot-daemon/thread-wpan.sock', mode 660, user 1084, group 1084
+[  374.953757][    T1] init: Activation of cgroup controller +memory failed in path /sys/fs/cgroup/system/uid_1084: Invalid argument
+[  374.964765][    T1] init: ... started service 'ot-daemon' has pid 14062
+[  374.964915][    T1] init: Control message: Processed ctl.interface_start for 'aidl/ot_daemon' from pid: 492 (/system/bin/servicemanager)
+[  374.965391][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Could not find android.hardware.bluetooth.socket.IBluetoothSocket/default in the VINTF manifest. No alternative instances declared in VINTF.
+[  375.098397][  T492] servicemanager: Notifying ot_daemon they do (previously: don't) have clients when service is guaranteed to be in use
+[  375.099308][  T492] libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for descriptor: '(not cached)'
+[  375.182901][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.185851][ T1065]  power-domain-top-cluster: gs_domain_c4_set_state:163: C4 disabled
+[  375.197421][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.197895][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.200912][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.203150][ T2778] [13:13:03.876021][dhd][wlan]wl_android_priv_cmd: Android private cmd "BTCOEXSCAN-STOP" on wlan0
+[  375.220139][ T1065] google-pcie 3c500000.pcie: Link up
+[  375.221158][ T1065] [13:13:03.894033][dhd][wlan]dhdpcie_resume_dev: Enter
+[  375.221177][ T1065] dhdpcie 0001:01:00.0: enabling device (0000 -> 0002)
+[  375.221290][ T1065] [13:13:03.894165][dhd][wlan]dhd_plat_l1ss_ctrl: Control L1ss RC side 1 
+[  375.221296][ T1065] [13:13:03.894171][dhd][wlan]dhd_pcie_l1ss_ctrl: Set aspm link state 1e (support_l1ss = 1)
+[  375.221338][ T1065] [13:13:03.894214][dhd][wlan]dhd_bus_dump_dar_registers: dar_clk_ctrl(0xa08:0x10040) dar_pwr_ctrl(0xa0c:0x30000) dar_intstat(0xa10:0x4000000)
+[  375.221345][ T1065] [13:13:03.894220][dhd][wlan]dhd_bus_dump_dar_registers: dar_errlog(0xa60:0x0) dar_erraddr(0xa64:0x0) dar_pcie_mbint(0xa68:0x0)
+[  375.234365][    C6] [13:13:03.907236][dhd][wlan]D2H_MB_DATA: D0 ACK
+[  375.234605][    C6] [13:13:03.907480][dhd][wlan]dhd_prot_process_msgbuf_rxcpl:Rx: Wakeup Packet received
+[  375.281669][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.282161][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.485849][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.518210][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.521480][  T492] servicemanager: Caller(pid=14014,uid=1002,sid=u:r:bluetooth:s0) Found android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default in device VINTF manifest.
+[  375.568383][  T503] type=1400 audit(1765717984.239:5086): avc:  denied  { write } for  comm="TracingMuxer" name="traced_producer" dev="tmpfs" ino=1793 scontext=u:r:mediacodec_google:s0 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+[  375.602366][ T2778] [13:13:04.275239][dhd][wlan]wl_android_priv_cmd: Android private cmd "BTCOEXSCAN-START" on wlan0
+[  375.605656][ T2778] [13:13:04.278527][dhd][wlan]wl_android_priv_cmd: Android private cmd "BTCOEXSCAN-START" on wlan0
+[  375.752046][ T1065] [13:13:04.424920][dhd][wlan]d3_inform:send
+[  375.752107][ T1065] [13:13:04.424981][dhd][wlan]MSI Mask=0xfffffffc
+[  375.752141][ T1065] [13:13:04.425014][dhd][wlan]MSI Status=0x000000
+[  375.752163][ T1065] [13:13:04.425037][dhd][wlan]ICD Status=0x002188
+[  375.772449][ T1065] [13:13:04.445320][dhd][wlan]d3ack_wait 996
+[  375.772516][ T1065] [13:13:04.445391][dhd][wlan]MSI Mask=0xfffffffc
+[  375.772547][ T1065] [13:13:04.445421][dhd][wlan]MSI Status=0x000000
+[  375.772570][ T1065] [13:13:04.445444][dhd][wlan]ICD Status=0x002188
+[  375.772670][ T1065] [13:13:04.445543][dhd][wlan]dhdpcie_suspend_dev: Enter
+[  375.772686][ T1065] [13:13:04.445561][dhd][wlan]dhd_plat_l1ss_ctrl: Control L1ss RC side 0 
+[  375.772700][ T1065] [13:13:04.445574][dhd][wlan]dhd_pcie_l1ss_ctrl: Set aspm link state 0 (support_l1ss = 1)
+[  375.786619][ T1065] google-pcie 3c500000.pcie: Link down
+[  375.787662][ T1065]  power-domain-top-cluster: gs_domain_c4_set_state:157: C4 enabled
+[  375.800315][ T1065]  power-domain-top-cluster: gs_domain_c4_set_state:163: C4 disabled
+[  375.829414][ T1065] google-pcie 3c500000.pcie: Link up
+[  375.830792][ T1065] [13:13:04.503667][dhd][wlan]dhdpcie_resume_dev: Enter
+[  375.830816][ T1065] dhdpcie 0001:01:00.0: enabling device (0000 -> 0002)
+[  375.830932][ T1065] [13:13:04.503807][dhd][wlan]dhd_plat_l1ss_ctrl: Control L1ss RC side 1 
+[  375.830937][ T1065] [13:13:04.503812][dhd][wlan]dhd_pcie_l1ss_ctrl: Set aspm link state 1e (support_l1ss = 1)
+[  375.831626][ T1065] [13:13:04.504501][dhd][wlan]dhd_bus_dump_dar_registers: dar_clk_ctrl(0xa08:0x10040) dar_pwr_ctrl(0xa0c:0x230000) dar_intstat(0xa10:0x4000000)
+[  375.831638][ T1065] [13:13:04.504513][dhd][wlan]dhd_bus_dump_dar_registers: dar_errlog(0xa60:0x0) dar_erraddr(0xa64:0x0) dar_pcie_mbint(0xa68:0x0)
+[  375.844324][    C6] [13:13:04.517197][dhd][wlan]D2H_MB_DATA: D0 ACK
+[  375.844358][    C6] [13:13:04.517233][dhd][wlan]dhd_prot_process_msgbuf_rxcpl:Rx: Wakeup Packet received
+[  375.860983][  T503] type=1400 audit(1765717984.531:5087): avc:  denied  { read } for  comm="m.jabra.moments" name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=744 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0 app=com.jabra.moments
+[  375.864314][  T503] type=1400 audit(1765717984.535:5088): avc:  denied  { getattr } for  comm="m.jabra.moments" path="/apex/apex-info-list.xml" dev="tmpfs" ino=92 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:apex_info_file:s0 tclass=file permissive=0 app=com.jabra.moments
+[  375.866182][  T503] logd: HexToBytes: Invalid characters: ", /
+[  375.982833][ T2651] [13:13:04.655708][cfg80211][wlan] wl_update_ml_link_stat : num_rate 36
+[  375.991061][  T503] type=1400 audit(1765717984.659:5089): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=553 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.jabra.moments
+[  375.994020][  T503] type=1400 audit(1765717984.659:5090): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=553 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.jabra.moments
+[  375.998139][  T503] type=1400 audit(1765717984.659:5091): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=553 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.jabra.moments
+[  375.998293][  T503] type=1400 audit(1765717984.659:5092): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=553 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.jabra.moments
+[  375.998396][  T503] type=1400 audit(1765717984.659:5093): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=553 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.jabra.moments
+[  376.024758][ T2778] [13:13:04.697633][cfg80211][wlan] wl_cfgvif_get_channel : [wlan0] freq:5180 width:1 chanspec:0xd826
+[  376.036023][ T2651] [13:13:04.708898][dhd][wlan]Supported feature_set 38dfb99ddf
+[  376.047684][  T503] type=1400 audit(1765717984.719:5094): avc:  denied  { write } for  comm="TracingMuxer" name="traced_producer" dev="tmpfs" ino=1793 scontext=u:r:hal_neuralnetworks_darwinn:s0 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+[  376.106097][  T503] type=1400 audit(1765717984.775:5095): avc:  denied  { read } for  comm="binder:14114_2" name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=774 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.jabra.moments
+[  376.106189][  T503] type=1400 audit(1765717984.775:5096): avc:  denied  { read } for  comm="binder:14114_2" name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=774 scontext=u:r:untrusted_app:s0:c75,c257,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.jabra.moments
+[  376.459161][ T1409] gtd: syna: Status: moisture:0 noise:0 freq-change:0, grip:0, palm:0, fast relax:1
+[  376.496119][ T1370] cpif: pcie_send_ap2cp_irq: Reserve doorbell interrupt: PCI not powered on
+[  376.533807][  T503] type=1400 audit(1765717985.199:5097): avc:  denied  { write } for  comm="TracingMuxer" name="traced_producer" dev="tmpfs" ino=1793 scontext=u:r:gxp_logging:s0 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+[  376.536838][  T503] type=1400 audit(1765717985.207:5098): avc:  denied  { write } for  comm="TracingMuxer" name="traced_producer" dev="tmpfs" ino=1793 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+[  376.547029][ T1409] gtd: syna: Status: moisture:0 noise:0 freq-change:0, grip:0, palm:0, fast relax:0
+[  376.563700][ T4588] google-pcie c500000.pcie: Link up
+[  376.600900][ T1409] gtd: syna: Status: moisture:0 noise:0 freq-change:0, grip:0, palm:0, fast relax:1
+[  376.781524][ T4588] google-pcie c500000.pcie: Link down
+[  376.955962][  T492] servicemanager: Caller(pid=14114,uid=10331,sid=u:r:untrusted_app:s0:c75,c257,c512,c768) Found android.hardware.media.c2.IComponentStore/default in device VINTF manifest.
+[  376.956240][  T492] servicemanager: Caller(pid=14114,uid=10331,sid=u:r:untrusted_app:s0:c75,c257,c512,c768) Found android.hardware.media.c2.IComponentStore/default in device VINTF manifest.
+[  376.962981][  T492] servicemanager: Caller(pid=14114,uid=10331,sid=u:r:untrusted_app:s0:c75,c257,c512,c768) Found android.hardware.media.c2.IComponentStore/default in device VINTF manifest.
+[  376.966362][  T492] servicemanager: Caller(pid=14114,uid=10331,sid=u:r:untrusted_app:s0:c75,c257,c512,c768) Found android.hardware.media.c2.IComponentStore/default2 in device VINTF manifest.
+[  376.970425][  T492] servicemanager: Caller(pid=14114,uid=10331,sid=u:r:untrusted_app:s0:c75,c257,c512,c768) Found android.hardware.media.c2.IComponentStore/software in framework VINTF manifest.
+[  377.021361][ T1039] google-wdt 200c4000.watchdog_cl0: keepalive, GTC: 1217.138051822
+[  377.021412][ T1039] google-wdt 200c5000.watchdog_cl1: keepalive, GTC: 1217.138113489
+[  377.163172][  T492] servicemanager: Caller(pid=14114,uid=10331,sid=u:r:untrusted_app:s0:c75,c257,c512,c768) Found android.hardware.media.c2.IComponentStore/default in device VINTF manifest.
+[  377.169410][  T492] servicemanager: Caller(pid=14114,uid=10331,sid=u:r:untrusted_app:s0:c75,c257,c512,c768) Found android.hardware.media.c2.IComponentStore/default in device VINTF manifest.
+[  377.300334][  T492] servicemanager: Caller(pid=14114,uid=10331,sid=u:r:untrusted_app:s0:c75,c257,c512,c768) Found android.hardware.media.c2.IComponentStore/default in device VINTF manifest.
+[  377.313888][ T1409] gtd: syna: Status: moisture:0 noise:0 freq-change:0, grip:0, palm:0, fast relax:0
+[  377.413748][ T1409] gtd: syna: Status: moisture:0 noise:0 freq-change:0, grip:0, palm:0, fast relax:1
+[  377.501077][ T1409] gtd: syna: Status: moisture:0 noise:0 freq-change:0, grip:0, palm:0, fast relax:0
+[  377.613500][  T932] healthd: battery l=53 v=3854 t=22.5 h=2 st=3 c=-1925000 fc=5092500 cc=18 chg=
+[  378.674133][   T94] ------------[ cut here ]------------
+[  378.674145][   T94] kernel BUG at fs/inode.c:669!
+[  378.674148][   T94] Internal error: Oops - BUG: 00000000f2000800 [#1] PREEMPT SMP
+[  378.674155][   T94] google-cdd 538c004.gcdd: context saved(CPU:6)
+[  378.674159][   T94] item - log_kevents is disabled
+[  378.674163][   T94] Modules linked in: cs40l26_i2c(O) syna_touch(O) bcmdhd4390(O) u100(O) cpif_page(O) cpif(O) shm_ipc(O) cp_thermal_zone(O) cp_pmic(O) st33spi(O) st21nfc(O) h2omg(O) nitrous(O) snd_soc_cs40l26(O) cs40l26_core(O) cl_dsp_core(O) vpu(O) google_pcie(O) google_mem_qos_mock_client(O) fwtp_google_gdmc(O) google_cpu_lpm_stats(O) google_cap_sysfs(O) s5910(O) pvrsrvkm(O) google_thermal_uclamp(O) google_thermal_sensor_stats(O) google_thermal_sensor(O) google_thermal_pressure_tj(O) google_powercap(O) google_devfreq_tj_cdev(O) google_thermal_cpm_mbox(O) lwis(O) gxp(O) buenos(O) iif(O) drm_g2d(O) panel_gs_s6e3hc4(O) rt9471_charger(O) p9221(O) max77779_pmic_i2c(O) max77779_i2cm_i2c(O) max77779_vimon_i2c(O) max77779_sp_i2c(O) max77779_fwupdate(O) max77779_fg_i2c(O) max77779_charger_i2c(O) max77729_uic(O) max77729_charger(O) max20339(O) ln8282_regulator(O) hl7132(O) google_dock(O) google_ccd(O) mailbox_wc(O) aoc_unit_test_dev(O) generic_source(O) gslc(O) google_powerdashboard(O) gpu_pf_state(O)
+[  378.674216][   T94]  google_icc_helper_mock_client(O) google_irm_stub(O) google_dta(O) google_gdmc_dhub(O) google_ra(O) lpm_pm_domains(O) google_ehld_coreinstr(O) google_pmu_ehld(O) goog_cpu_idle_info(O) google_gem(O) irq_extended_sysfs(O) manual_lpcm(O) usb_f_dm1(O) spmi_bit_bang(O) slg51002_core(O) slg51002_regulator(O) perf_trace_counters(O) hardlockup_watchdog(O) gnssif(O) gnss_spi(O) slc_dummy(O) slc_pt(O) vh_thermal(O) pixel_boot_metrics(O) pinctrl_slg51002(O) mac80211 cfg80211 coresight_trbe coresight_catu coresight_stm stm_core coresight_etm4x coresight_replicator coresight_funnel coresight_tmc coresight softdog i2c_dev spi_loopback_test cma_heap fscache netfs nfc mac802154 ieee802154_socket ieee802154_6lowpan ieee802154 nhc_udp nhc_routing nhc_mobility nhc_ipv6 nhc_hop nhc_fragment nhc_dest 6lowpan 9pnet_fd 9pnet l2tp_ppp l2tp_core hidp rfcomm can_gw can_bcm can_raw can tls vmw_vsock_virtio_transport 8021q btsdio hci_uart btqca btbcm bluetooth rfkill ptp pps_core ftdi_sio usbserial cdc_acm r8153_ecm aqc111 cdc_ncm
+[  378.674278][   T94]  cdc_eem cdc_ether ax88179_178a asix usbnet r8152 rtl8150 wwan pptp pppox ppp_mppe ppp_deflate bsd_comp ppp_generic slhc slcan vcan can_dev mii macsec vcpu_stall_detector open_dice virtio_blk virtio_console cctrng virtio_balloon virtio_pci virtio_pci_legacy_dev virtio_pci_modern_dev libarc4 kheaders gzvm google_bcl(O) max77759_charger(O) max77779_fg_spmi(O) qbt_handler(O) goog_touch_interface(O) max77779_fg(O) max77779_charger_spmi(O) max77729_pmic(O) max77779_sp_spmi(O) max77779_i2cm_spmi(O) max77779_vimon_spmi(O) aoc_uwb_platform_drv(O) google_battery(O) max77779_charger(O) aoc_alsa_dev(O) touch_bus_negotiator(O) aoc_usb_driver(O) google_charger(O) google_cpm(O) max77779_sp(O) pca9468(O) google_wlc(O) google_dual_batt_gauge(O) ln8411(O) max1720x_battery(O) max77779_vimon(O) pixel_reboot(O) aoc_alsa_dev_util(O) aoc_char_dev(O) aoc_channel_dev(O) aoc_control_dev(O) aoc_uwb_service_dev(O) aoc_tbn_service_dev(O) vs_drm(O) google_bms(O) panel_gs_bmea(O) panel_gs_flea(O) panel_gs_cm4(O) panel_gs_fleb(O)
+[  378.674334][   T94]  tcpci_max777x9_spmi(O) panel_gs_km4(O) panel_gs_simple(O) panel_gs_tk4b(O) panel_gs_tg4c(O) panel_gs_tk4c(O) google_8250_dw(O) aoc_core(O) tcpci_max77759(O) gs_panel(O) google_cpufreq(O) pixel_debug_kinfo(O) gs_debug_test(O) hardlockup_debug(O) ufs(O) gsa_gsc(O) snd_soc_cs35l43_i2c(O) tzprot(O) snd_soc_cs35l43_spi(O) zcomp_eh(O) zcomp_cpu(O) gsa(O) bc_max77759(O) dwc_dptx(O) da9188_regulator(O) da9188_gpio(O) da9188_rtc(O) da9188_vgpio(O) dwc3_google(O) eh(O) fwtp_cpm_module(O) gcdd(O) goog_mba_gdmc_iface_test(O) google_8250(O) google_ccf_devfreq(O) google_dsufreq(O) google_devfreq(O) google_irm_devfreq(O) gvdu(O) max777x9_contaminant(O) samsung_dma_heap(O) pl330(O) pixel_em(O) pixel_metrics(O) pf_state_cpm(O) smra(O) snd_soc_cs35l43(O) zram_gs(O) arm_smmu_v3(O) pixel_stat_mm(O) usb_psy(O) clk_cpm(O) da9188_core(O) google_icc(O) dvfs_helper(O) google_ip_idle_notifier(O) goog_mba_gdmc_iface(O) gcma(O) goog_mba_cpm_iface_test(O) google_wdt(O) google_8250_base(O) google_irm(O) google_cpmlog(O)
+[  378.674377][   T94]  google_vote_manager(O) google_role_sw(O) gs_governor_dsulat(O) google_timestamp_sync(O) google_odpm(O) gs_governor_memlat(O) max77759_contaminant(O) irq_google_cpm(O) i2c_designware_platform(O) keydebug(O) max77779_contaminant(O) max77779_pmic_sgpio(O) max77779_pmic_irq(O) max77779_pmic_pinctrl(O) max77779_pmic_spmi(O) mipi_dsi2h(O) mbfs_cpm_backend(O) mipi_cdphy(O) trusty_virtio(O) pa_kill(O) rst_cpm(O) pixel_trim(O) sbb_mux(O) snd_soc_wm_adsp(O) trusty_ipc(O) spi_dw_mmio(O) trusty_log(O) usbc_cooling_dev(O) vh_sched(O) acfw_debug(O) arm_cmn trusty_core(O) gvotable(O) arm_dsu_pmu at24 audiometrics(O) drm_display_helper bookerci(O) cstate_ctrl(O) logbuffer(O) debug_reboot(O) fw_cs_dsp(O) dw_i3c_master(O) google_gtc(O) fwtp_lib(O) vh_mm(O) google_mem_qos(O) goog_chip_info(O) goog_mba_aggr(O) google_pm_qos(O) google_usb_phy(O) google_eusb2_repeater(O) google_gpdma(O) gs_drm_connector(O) google_sst(O) google_modemctl(O) gs_domain_idle(O) google_tcpci_shim(O) i2c_designware_core(O) gs_governor_utils(O)
+[  378.674426][   T94]  gs_perf_mon(O) heatmap(O) max77779_i2cm(O) keycombo(O) max77759_helper(O) kernel_top(O) max77779_pmic(O) nvmem_rmem metrics_collection(O) mbfs(O) pixel_debug_test(O) rt6160_regulator(O) regmap_goog_spmi(O) pixel_stat_sysfs(O) sched_tp(O) samsung_secure_iova(O) systrace(O) s2dos07x02_regulator(O) sg usb_f_dm(O) spmi_smartdv(O) sscoredump(O) spi_dw vh_cgroup(O) vh_fs(O) touch_offload(O) st54spi(O) tps628600_regulator(O) zsmalloc xhci_sideband vh_preemptirq_long(O) xhci_goog_dma(O) arm_smmu_v3_kvm(O) io_pgtable_pixel(O) irq_gia_google(O) irq_gia_lib(O) power_controller(O) goog_mba_cpm_iface(O) pinctrl(O) goog_mba_ctrl(O)
+[  378.674454][   T94] CPU: 6 PID: 94 Comm: kswapd0 Tainted: G S      W  O    T  6.6.116-android15-8-g91416c60573c-4k #1 1f1d1190136949585de6c7f325dc43487cdefabd
+[  378.674459][   T94] Hardware name: MUSTANG MP based on LGA (DT)
+[  378.674461][   T94] pstate: a1400005 (NzCv daif +PAN -UAO -TCO +DIT -SSBS BTYPE=--)
+[  378.674464][   T94] pc : evict+0x4e0/0x504
+[  378.674476][   T94] lr : evict+0x214/0x504
+[  378.674479][   T94] sp : ffff8000807a36e0
+[  378.674484][   T94] x29: ffff8000807a3740 x28: 00000000fff7fbff x27: ffffc59f43696b98
+[  378.674487][   T94] x26: ffffc59f434e5080 x25: f1ff3e225485b318 x24: f1ff3e225485b368
+[  378.674490][   T94] x23: 722191a02d60fac0 x22: ffffc59f42b0be58 x21: f1ff3e225485b520
+[  378.674493][   T94] x20: f1ff3e225485b40c x19: f1ff3e225485b300 x18: ffff800080796058
+[  378.674497][   T94] x17: 000000005c740298 x16: 000000005c740298 x15: 0000000000000000
+[  378.674502][   T94] x14: 0000000000000400 x13: 0000000040000000 x12: 0000000000000001
+[  378.674507][   T94] x11: 0000000000000000 x10: 0000000100000000 x9 : 0000000000000000
+[  378.674516][   T94] x8 : f1ff3e225485b308 x7 : 0000000000000020 x6 : 0000000000000008
+[  378.674520][   T94] x5 : ffff8000807a3a60 x4 : ffff8000807a3938 x3 : ffff8000807a3938
+[  378.674527][   T94] x2 : ffffffffffffffff x1 : 0000000000000000 x0 : f1ff3e225485b520
+[  378.674531][   T94] Call trace:
+[  378.674533][   T94]  evict+0x4e0/0x504
+[  378.674537][   T94]  iput+0x398/0x42c
+[  378.674541][   T94]  dentry_unlink_inode+0x18c/0x1dc
+[  378.674553][   T94]  __dentry_kill+0x138/0x2f8
+[  378.674556][   T94]  shrink_dentry_list+0x68/0x2e4
+[  378.674560][   T94]  super_cache_scan+0x1a0/0x250
+[  378.674566][   T94]  do_shrink_slab+0x1b8/0x6e0
+[  378.674578][   T94]  shrink_slab+0x480/0x5b0
+[  378.674581][   T94]  shrink_node+0x35c/0x1954
+[  378.674586][   T94]  kswapd+0x1128/0x226c
+[  378.674590][   T94]  kthread+0x168/0x1d4
+[  378.674595][   T94]  ret_from_fork+0x10/0x20
+[  378.674601][   T94] Code: d4210000 d4210000 d4210000 d4210000 (d4210000) 
+[  378.674605][   T94] ---[ end trace 0000000000000000 ]---
+[  378.674607][   T94] Kernel panic - not syncing: Oops - BUG: Fatal exception
+[  378.674614][   T94] SMP: stopping secondary CPUs
+[  378.674625][    C5] google-cdd 538c004.gcdd: context saved(CPU:5)
+[  378.674630][    C4] google-cdd 538c004.gcdd: context saved(CPU:4)
+[  378.674636][    C2] google-cdd 538c004.gcdd: context saved(CPU:2)
+[  378.674641][    C3] google-cdd 538c004.gcdd: context saved(CPU:3)
+[  378.674648][    C7] google-cdd 538c004.gcdd: context saved(CPU:7)
+[  378.674659][    C0] google-cdd 538c004.gcdd: context saved(CPU:0)
+[  378.674671][    C1] google-cdd 538c004.gcdd: context saved(CPU:1)
+[  378.680712][   T94] Kernel Offset: 0x459ec1000000 from 0xffff800080000000
+[  378.680724][   T94] PHYS_OFFSET: 0xffffc1de40000000
+[  378.680726][   T94] CPU features: 0x000003,00000000,f06b4d43,93fff667
+[  378.680731][   T94] Memory Limit: none
+[  378.680735][   T94] Hardlockup CPU mask: 0x0
+[  378.680738][   T94] cpif: s5100_send_panic_noti_ext: Send CMD_KERNEL_PANIC message to CP
+[  378.680743][   T94] cpif: pcie_send_ap2cp_irq: Reserve doorbell interrupt: PCI not powered on
+[  378.680771][   T94] item - log_kevents is disabled
+[  378.680776][   T94] 
+[  378.680777][   T94]  current proc : 94 kswapd0
+[  378.680779][   T94] ------------------------------------------------------------------------------
+[  378.680781][   T94]      pid    uTime    sTime         exec(ns) stat cpu          user_pc      task_struct              comm
+[  378.680786][   T94] ------------------------------------------------------------------------------
+[  378.680788][   T94]        0                0                0                0 R(0)   0                0                0 *        swapper/0
+[  378.680793][   T94] task:swapper/0       state:R  running task     stack:0     pid:0     ppid:0      flags:0x00000008
+[  378.680798][   T94] Call trace:
+[  378.680799][   T94]  __switch_to+0x234/0x430
+[  378.680811][   T94]  __schedule+0x5a4/0xc24
+[  378.680814][   T94]  do_idle+0x470/0x528
+[  378.680820][   T94]  cpu_startup_entry+0xc0/0xe8
+[  378.680825][   T94]  rest_init+0xec/0xf0
+[  378.680827][   T94]  arch_call_rest_init+0x18/0x1c
+[  378.680851][   T94]  start_kernel+0x43c/0x530
+[  378.680854][   T94]  __primary_switched+0xc4/0x8fc0
+[  378.680885][   T94]       94                0      25002777407     372791063939 R(0)   6                0                0 *          kswapd0
+[  378.680888][   T94] task:kswapd0         state:R  running task     stack:0     pid:94    ppid:2      flags:0x0000000a
+[  378.680891][   T94] Call trace:
+[  378.680893][   T94]  dump_backtrace+0x100/0x210
+[  378.680905][   T94]  sched_show_task+0x1e4/0x3fc
+[  378.680910][   T94]  google_cdd_dump_one_task_info+0x188/0x1ac [gcdd 92b76504ab17e3a04fe9c206b59e34345bfd4816]
+[  378.680933][   T94]  google_cdd_dump_task_info+0xcc/0x134 [gcdd 92b76504ab17e3a04fe9c206b59e34345bfd4816]
+[  378.680946][   T94]  google_cdd_panic_handler+0x2e8/0x3a8 [gcdd 92b76504ab17e3a04fe9c206b59e34345bfd4816]
+[  378.680957][   T94]  notifier_call_chain+0xa0/0x1bc
+[  378.680968][   T94]  panic+0x1b8/0x470
+[  378.680987][   T94]  die+0x574/0x5f8
+[  378.680990][   T94]  bug_handler+0x50/0x10c
+[  378.680997][   T94]  brk_handler+0xb0/0x17c
+[  378.681012][   T94]  do_debug_exception+0xc8/0x184
+[  378.681016][   T94]  el1_dbg+0x60/0x7c
+[  378.681033][   T94]  el1h_64_sync_handler+0x48/0xb8
+[  378.681037][   T94]  el1h_64_sync+0x68/0x6c
+[  378.681040][   T94]  evict+0x4e0/0x504
+[  378.681042][   T94]  iput+0x398/0x42c
+[  378.681044][   T94]  dentry_unlink_inode+0x18c/0x1dc
+[  378.681048][   T94]  __dentry_kill+0x138/0x2f8
+[  378.681051][   T94]  shrink_dentry_list+0x68/0x2e4
+[  378.681054][   T94]  super_cache_scan+0x1a0/0x250
+[  378.681057][   T94]  do_shrink_slab+0x1b8/0x6e0
+[  378.681060][   T94]  shrink_slab+0x480/0x5b0
+[  378.681063][   T94]  shrink_node+0x35c/0x1954
+[  378.681065][   T94]  kswapd+0x1128/0x226c
+[  378.681068][   T94]  kthread+0x168/0x1d4
+[  378.681070][   T94]  ret_from_fork+0x10/0x20
+[  378.681083][   T94]      204                0      16932797505     373813112613 R(0)   3                0                0 *   eh_comp_thread
+[  378.681086][   T94] task:eh_comp_thread  state:R  running task     stack:0     pid:204   ppid:2      flags:0x00000008
+[  378.681089][   T94] Call trace:
+[  378.681091][   T94]  __switch_to+0x234/0x430
+[  378.681094][   T94]  0x3e002000e38400d1
+[  378.681133][   T94]      538       4299357379       2166070655     371369104774 R(0)   2                0                0 *   surfaceflinger
+[  378.681136][   T94] task:surfaceflinger  state:R  running task     stack:0     pid:538   ppid:1      flags:0x04800000
+[  378.681139][   T94] Call trace:
+[  378.681140][   T94]  __switch_to+0x234/0x430
+[  378.681143][   T94]  __kmem_cache_free+0xbc/0x30c
+[  378.681154][   T94]  kfree+0x80/0x188
+[  378.681164][   T94]  binder_delete_free_buffer+0xc4/0xf0
+[  378.681180][   T94]  0xffff3e2283e63a80
+[  378.681895][   T94]     8207       2560024981       1767810181     373782298550 R(0)   4                0                0       RenderThread
+[  378.681899][   T94] task:RenderThread    state:R  running task     stack:0     pid:8207  ppid:884    flags:0x04800800
+[  378.681902][   T94] Call trace:
+[  378.681904][   T94]  __switch_to+0x234/0x430
+[  378.681907][   T94]  0xffffc59f00000101
+[  378.681974][   T94]     8915         61130740        449961882     356907373072 R(0)   0                0                0         Cache2 I/O
+[  378.681977][   T94] task:Cache2 I/O      state:R  running task     stack:0     pid:8915  ppid:884    flags:0x04000808
+[  378.681981][   T94] Call trace:
+[  378.681982][   T94]  __switch_to+0x234/0x430
+[  378.681984][   T94]  __schedule+0x5a8/0xc24
+[  378.681987][   T94]  schedule+0x124/0x2cc
+[  378.681990][   T94]  folio_wait_bit_common+0x2cc/0x598
+[  378.682004][   T94]  __get_node_page+0xdc/0x428
+[  378.682021][   T94]  f2fs_iget+0x330/0x1544
+[  378.682029][   T94]  f2fs_lookup+0x120/0x5c4
+[  378.682033][   T94]  __lookup_slow+0x100/0x180
+[  378.682036][   T94]  lookup_slow+0xa8/0x11c
+[  378.682038][   T94]  walk_component+0x12c/0x144
+[  378.682041][   T94]  path_lookupat+0x5c/0x134
+[  378.682044][   T94]  filename_lookup+0xd0/0x1c4
+[  378.682046][   T94]  user_path_at_empty+0x54/0x10c
+[  378.682049][   T94]  do_faccessat+0x1b0/0x44c
+[  378.682065][   T94]  __arm64_sys_faccessat+0x2c/0x3c
+[  378.682068][   T94]  invoke_syscall+0x8c/0x11c
+[  378.682077][   T94]  el0_svc_common+0x88/0xf0
+[  378.682079][   T94]  do_el0_svc+0x24/0x34
+[  378.682082][   T94]  el0_svc+0x40/0xa8
+[  378.682084][   T94]  el0t_64_sync_handler+0x8c/0x108
+[  378.682086][   T94]  el0t_64_sync+0x1a8/0x1ac
+[  378.682505][   T94] ------------------------------------------------------------------------------
+[  378.682509][   T94] google-cdd 538c004.gcdd: google-cdd physical / virtual memory layout:
+[  378.682511][   T94] cdd_header      : phys:0x00000000951f8000 / virt:0000000000000000 / size:0x8000 / en:1
+[  378.682515][   T94] google-cdd 538c004.gcdd: total_item_size: 32KB, google_cdd_log struct size: 2192KB
+[  378.682518][   T94] google-cdd-log physical / virtual memory layout:
+[  378.682521][   T94] ==========================================================
+[  378.682523][   T94] Panic Report (12-14 13:13:07)
+[  378.682525][   T94] ==========================================================
+[  378.682527][   T94] <irq info>
+[  378.682530][   T94] ----------------------------------------------------------
+[  378.682532][   T94] sum irq : 3060935
+[  378.682532][   T94] ----------------------------------------------------------
+[  378.682538][   T94] irq-1   (hwirq-0  ) :  1138364 IPI
+[  378.682541][   T94] irq-2   (hwirq-1  ) :   602323 IPI
+[  378.682550][   T94] irq-23  (hwirq-30 ) :   662573 arch_timer
+[  378.682678][   T94] irq-960 (hwirq-576) :    73478 ufshcd-cq
+[  378.682681][   T94] irq-965 (hwirq-581) :    62903 ufshcd-cq
+[  378.682730][   T94] ==========================================================
+[  378.682733][   T94] google_cdd_do_dpm_policy: KP: Oops - BUG: Fatal exception: comm:kswapd0 PC:evict+0x4e0/0x504 LR:evict+0x214/0x504
+[  378.682735][   T94] no-op
+[  378.682741][   T94] google-cdd 538c004.gcdd: ready to do restart.
+[  378.682743][   T94] google-cdd 538c004.gcdd: skip context saved(CPU:6)
+[   0.332047][I] DBL Cold Boot
+[   0.334381][I] gsp_ci: Booker CI initialization started
+[   0.337350][I] Booker: Triggered all HNF SF
+[   0.339743][I] Booker: Configured all SBSXs
+[   0.342160][I] Booker: Configured all MTUs
+[   0.344504][I] Booker: Configured all MTSXs
+[   0.346870][I] Booker: Configured all HNI SAMs
+[   0.348957][I] Booker: Configured all HNF SAMs
+[   0.351115][I] Booker: Configured all RN-SAMs
+[   0.353182][I] ...waiting for booker init
+[   0.355175][I] gsp_ci: Booker CI initialization finished
+[   0.366228][I] DBL: Booting with cache enabled
+[   0.368429][I] Booting off UFS
+[   0.378695][I] LUN 1 has 16384 blocks of size 4096 bytes
+[   0.379016][I] LUN 2 has 16384 blocks of size 4096 bytes
+[   0.379301][I] LUN 3 has 1024 blocks of size 4096 bytes
+[   0.379925][I] DHub baudrate set to 1,500,000
+[   0.380092][I] DBL: 14378951
+[   0.380143][I] APC breadcrumb
+[   0.380174][I] stages(S): 0x00004200 / 0x00002008
+[   0.380234][I] flags(S): 0x00000006 / 0x00000006
+[   0.380305][I] stages(NS): 0x00006004 / 0x00000000
+[   0.380369][I] flags(NS): 0x00000000 / 0x00000000
+[   0.380452][D] MBOX: gsa-mba: num of mailboxes 8
+[   0.380552][I] GSA Breadcrumbs: [
+    0x008022,
+    0x000000,
+    0x000000,
+]
+[   0.380668][I] Running a/b recovery logic
+[   0.380832][I] Active slot is slot B
+[   0.380863][I] Slot A: unbootable, successful, 2 retries left
+[   0.380917][I] Slot B: active, successful, 2 retries left
+[   0.380967][I] A/B: active slot boot ok
+[   0.381324][I] Successfully updated devinfo in UFS
+[   0.381382][I] Platform Info: 070506010000
+[   0.381665][I] MFW for DBL is active
+[   0.382037][I] Loading gsa_bl1
+[   0.382533][I] gsa_bl1 successfully loaded (32768 bytes) (455 us)!
+[   0.389045][I] Authenticated gsa_bl1 (6486 us)!
+[   0.389088][I] Fuses indicate Samsung16Gb DRAM part
+[   0.389130][I] Loading did7
+[   0.389163][I] Fuses indicate Samsung16Gb DRAM part
+[   0.390378][I] did7 successfully loaded (151552 bytes) (1206 us)!
+[   0.397558][I] Authenticated did7 (7156 us)!
+[   0.397597][I] Loading dphy
+[   0.399342][I] dphy successfully loaded (282624 bytes) (1695 us)!
+[   0.407817][I] Authenticated dphy (8448 us)!
+[   0.407856][I] Loading dbc
+[   0.409389][I] dbc successfully loaded (241664 bytes) (1485 us)!
+[   0.417649][I] Authenticated dbc (8236 us)!
+[   0.431687][I] DBC: Booting with data cache enabled
+[   0.432044][I] MAX77779 PMIC revision 2
+[   0.432119][I] MAX77779 TCPC vendor ID 0x0456
+[   0.432188][I] MAX77779 TCPC product ID 0x7779
+[   0.432261][I] Enabling charging
+[   0.432326][I] VCELL = 3905 mV
+[   0.432380][A] DBC: 14378951
+[   0.432425][A] M0+ SPI version: 0
+[   0.432458][A] start - cpm::wait_for_boot_sequencer_completion
+[   0.432536][I] precharge: 3905 mV
+[   0.432574][I] battery charged over threshold, proceeding with boot
+[   0.432710][A] start - dbc::memory::init
+[   0.432759][A] start - dbl::load_ddr_training_data
+[   0.435594][A] start - CPM bootargs
+[   0.435641][A] start - images::load_all
+[   0.435697][I] Loading gdmc
+[   0.437653][I] gdmc successfully loaded (319488 bytes) (1901 us)!
+[   0.449493][I] Authenticated gdmc (11816 us)!
+[   0.449532][I] Loading cpm
+[   0.452537][I] cpm successfully loaded (507904 bytes) (2941 us)!
+[   0.470335][I] Authenticated cpm (17774 us)!
+[   0.470375][I] Loading cap
+[   0.470750][I] cap successfully loaded (28672 bytes) (340 us)!
+[   0.477474][I] Authenticated cap (6702 us)!
+[   0.477515][D] MBOX: cpm-mba: num of mailboxes 32
+[   0.485594][A] start - dbc::memory::post_init
+[   0.485661][I] Using DRAM initialization version: 4512b55b
+[   0.485719][A] Executing sequence 'cold_boot_pre_init'
+[   0.494325][D] Found saved data from previous DRAM training
+[   0.494371][A] Executing sequence 'quick_boot_seq'
+[   0.496660][D] Restoring PIE and ACSM SRAMs
+[   0.519094][D] Restoring Quickboot CSRs
+[   0.521501][D] GMC is in SE mode
+[   0.521666][D] Writing ImemMissionMode DDR PHY firmware on Broadcast
+[   0.565294][A] Executing sequence 'cold_boot_mem_ctrl_init_quick_boot'
+[   0.566084][D] MBOX: cpm-mba: num of mailboxes 32
+[   0.567911][I] Started writing boot arguments to GDMC
+[   0.572212][I] Started writing boot arguments to CPM
+[   0.572479][D] Crash Reset init
+[   0.573789][A] Executing sequence 'scan2mem_init'
+[   0.575332][I] Sending init GMC DVFS command to CPM
+[   0.577457][D] DramInfo = [DramInfo { lpddr_type: LPDDR5, manufacturer_id: Samsung, revision_id_1: 9, revision_id_2: 17, io_width: IOWidthX16, density: [Gb16, Gb16] }, DramInfo { lpddr_type: LPDDR5, manufacturer_id: Samsung, revision_id_1: 9, revision_id_2: 17, io_width: IOWidthX16, density: [Gb16, Gb16] }, DramInfo { lpddr_type: LPDDR5, manufacturer_id: Samsung, revision_id_1: 9, revision_id_2: 17, io_width: IOWidthX16, density: [Gb16, Gb16] }, DramInfo { lpddr_type: LPDDR5, manufacturer_id: Samsung, revision_id_1: 9, revision_id_2: 17, io_width: IOWidthX16, density: [Gb16, Gb16] }]
+[   0.577947][A] Total DRAM detected: 17179869184 Bytes (16GB, 2 Ranks)
+[   0.578043][D] RFM isn't needed for this DRAM
+[   0.581011][A] The current DRAM speed is: 3072 MT/s
+[   0.581091][A] start - dbc::reboot_reason::init
+[   0.582929][I] DRAM size          : 0x400000000
+[   0.582985][I] DRAM manufacturer  : 0x1
+[   0.583024][I] DRAM revision id 1 : 0x9
+[   0.583064][I] MTE addr           : 0xbe0f83000
+[   0.583144][I] Loading gc_dram
+[   0.583619][I] gc_dram successfully loaded (143360 bytes) (424 us)!
+[   0.590885][I] Authenticated gc_dram (7231 us)!
+[   0.590931][I] Loading gsa_fw
+[   0.597606][I] gsa_fw successfully loaded (1175552 bytes) (6567 us)!
+[   0.617809][I] Authenticated gsa_fw (20169 us)!
+[   0.901625][I] gsa_fw secure mbox now available (283757 us)!
+[   0.902774][I] Loading bl31
+[   0.904151][I] bl31 successfully loaded (118784 bytes) (1356 us)!
+[   1.044463][I] Authenticated bl31 (140298 us)!
+[   1.044487][I] Loading bl32
+[   1.051564][I] bl32 successfully loaded (9879552 bytes) (6844 us)!
+[   1.072531][I] Authenticated bl32 (20950 us)!
+[   1.072554][I] Loading bl33
+[   1.075052][I] bl33 successfully loaded (3014656 bytes) (2412 us)!
+[   1.083504][I] Authenticated bl33 (8435 us)!
+[   1.086310][I] UFS teardown successful
+[   1.086333][I] USB platform teardown attempt concluded.
+[   1.086369][I] MFW for DBL is disabled
+[   1.086595][I] ac_dt_socversion: 0x00000002 (LGA_B0)
+[   1.086686][I] ac_dt_cdtproduct: 0x00000020 (mustang)
+[   1.086752][I] init_seq begin
+[   1.086789][I] init_seq end
+[   1.086824][I] init_others begin
+[   1.087919][I] sswrp_cpm@5000000/acoi@540000: init
+[   1.088003][I] sswrp_cpm@5000000/acoi@540000/init,trustedfirmware: apply
+[   1.088171][I] sswrp_cpm@5000000/acoi@540000/init,trustedfirmware,cpu,common: apply
+[   1.088212][I] sswrp_cpm@5000000/acoi@540000/init,trustedfirmware,cpu,b0: apply
+[   1.109437][I] init_others end
+[   1.109474][I] initialized 123 drivers
+[   1.109539][I] Jumping to BL31
+LSIOE detection is 1 (0 is unavailable)
+[   1.391911] <0> [I] [MAIN] 
+welcome to lk/MP
+
+[   1.391941] <0> [I] [MAIN] boot args 0x1 0x0 0x0 0x0
+trusty_dev_common.c: INFO selected trusty api version: 3 (requested 3)
+[   1.393017] <0> [I] [IOMMU] IO Coherency enabled
+[   1.393051] <0> [I] [UFS] Starting platform init
+[   1.395347] <0> [I] [UFS] performing full initialization
+[   1.397317] <0> [I] [UFS] controller version 4.0 found
+[   1.397359] <0> [I] [UFS] capabilities 0x53870f1f
+[   1.442787] <0> [I] [UFS] UFS device found
+[   1.445917] <0> [I] [UFS] device init done: 1ms:2ms, tries 1
+[   1.446928] <0> [I] [UFS] performing phy calibration
+[   1.456887] <0> [I] [UFS] ufshc_power_mode_change HS gear 5
+[   1.458891] <0> [I] [UFS] ufshc: bBootLunEn 0x2
+[   1.459058] <0> [I] [UFS] UFS device KIOXIA THGJFJT1E45BATPC version 4.0
+[   1.459106] <0> [I] [UFS] Enabled LUNs found 4
+[   1.459175] <0> [I] [UFS] UFS device total size 255944818688
+[   1.459775] <0> [I] [UFS] Write Booster: available buffer=0xa lifetime=0x1 current buffer=0x2000
+[   1.462466] <0> [I] Soc Product ID: 0x00005
+[   1.462502] <0> [I] Soc rev: B0
+[   1.463400] <0> [I] [DPM] SBDP not present (incorrect version - 0)
+[   1.463480] <0> [E] [DPM] target_dpm_sbdp_init, err -7
+[   1.463522] <0> [E] [DPM] check header failed
+[   1.464246] <0> [I] Anacapa DA9188_BBAT_SYSEVENT_0 0x40
+[   1.464925] <0> [I] Anacapa DA9188_BBAT_SYSEVENT_4 0x00
+[   1.465589] <0> [I] Anacapa DA9188_BBAT_SYSEVENT_5 0x00
+[   1.466276] <0> [I] Anacapa DA9188_BBAT_SYSEVENT_19 0x08
+[   1.466765] <0> [I] [LGA] ABL version: deepspace-16.4-14378951
+[   1.466812] <0> [I] [LGA] ABL build type: official build
+[   1.466853] <0> [I] DVFS: Switching mode to: Performance
+[   1.466892] <0> [I] DVFS: Set dvfs id 0 to opp 2
+[   1.466926] <0> [I] DVFS: Set dvfs id 1 to opp 5
+[   1.466955] <0> [I] DVFS: Set dvfs id 2 to opp 2
+[   1.467403] <0> [I] DVFS: Set dvfs id 3 to opp 1
+[   1.469454] <0> [I] [LGA] boot slot: b
+[   1.471353] <0> [I] [A/B] slot data a: 0x00000302
+[   1.471385] <0> [I] [A/B] slot data b: 0x00000602
+APC Breadcrumbs:
+ stages(S): 00004200 / 00004200
+  flags(S): 00000006 / 00000006
+ stages(NS): 00006004 / 00006004
+  flags(NS): 00000000 / 00000000
+[   1.472999] <0> [I] [LGA] platform info: 070506010000
+[   1.473336] <0> [I] [LGA] Initializing target devices
+[   1.473372] <0> [I] [dev] initializing device i2c:cli10
+i2c:cli10 initialized
+[   1.474519] <0> [I] [dev] initializing device i2c:cli14
+i2c:cli14 initialized
+[   1.475650] <0> [I] [dev] initializing device spmi:spmi1
+[   1.475691] <0> [I] [SPMI] spmi_init: spmi1(0xffffffff053f1000)
+[   1.475745] <0> [I] [dev] initializing device i2cm:i2cm0_spmi
+[   1.475787] <0> [I] [dev] initializing device cs40l2x:cs40l27
+[   1.480979] <0> [I] [CS40L2x] CS40L27R found
+[   1.481152] <0> [I] [dev] initializing device nfc:st21nfc
+[   1.481370] <0> [I] [S2DOS07X02] display 0: rev 2 found
+[   1.481464] <0> [I] [MAX77779] TOPSYS_INT = 0x0
+[   1.482091] <0> [BMS] found max77779 on spmi1
+[   1.488279] <0> [BMS] mustang: found max77371 on i2cm
+[   1.488678] <0> [I] [MAX77779fg] FG device name 0x5100
+[   1.488811] <0> [I] [MAX77779fg] FG firmware 3.26 (rev: 0x02), TestProgramRev: 56
+[   1.489009] <0> [I] [BMS] [max77779fg] SOC(53), VCELL(3905), INOW(-393), IAVG(-509)
+[   1.489077] <0> [I] [MAX77759] tcpc vendor id 56
+[   1.489673] <0> [I] [BMS] fship 0x0
+[   1.489740] <0> [I] [BMS] master disconnect reason 0x0 ret:0
+[   1.489987] <0> [I] [LGA] DISABLE LDO 2S -> 0
+Detected FIFO size: 256 bytes
+SSI Version ID: 0x3430332a
+[   1.494847] <0> [I] [LGA] Initializing target devices done
+[   1.500176] <0> [I] [LGA] RTC TIME: 187881216
+[   1.500412] <0> [I] CPU Temp: 33C
+[   1.500695] <0> [I] sem_config_execute.
+[   1.500719] <0> [I] sem_configs initialized successfully at address: 0xffff00008b433000
+[   1.501026] <0> [I] [BOOTREASON] CPM thermal trip breadcrumb: 0x0
+Main-PMIC reset reason: 0x1
+Sub-PMIC reset reason: 0x19
+
+[   1.535909] <0> [I] [DSI2] Start DSI-0 Init, autoMode Enable: 0, ctrlMode: 0
+[   1.561366] <0> [I] [DSI2.CORE_MODE] DSI2 Core operating mode is set: 4
+[   1.575909] <0> [I] [gs-panel] panel:google-mtea, id:40a1a00a, rev:05010000
+[   1.575957] <0> [I] [DISP] display[0]:width:1344
+[   1.575986] <0> [I] [DISP] display[0]:height:2992
+[   1.652452] <0> [E] [CDD] [   8.597163] <0> [I] [CDD] -------------------- CDD LOGS START --------------------
+[   8.598746] <0> [I] [BOOTREASON] Reset stat: 0x3
+GDMC reboot breadcrumb: 0xbaba
+APC WDT sub reason: 0xcbca
+Setting reboot reason to 0xbaba
+CPM thermal trip breadcrumb: 0x0
+Main-PMIC reset reason: 0x1
+Sub-PMIC reset reason: 0x1
+
+[   8.603505] <0> [CDD] APC Breadcrumbs:
+ stages(S): 0000440F / 00004200
+  flags(S): 00000006 / 00000006
+ stages(NS): 00006004 / 00006004
+  flags(NS): 00000000 / 00000000
+[   8.606779] <0> [I] Waking-up secondary cores for cache flush...
+[   8.610934] <0> [I] Activating CPU 1 (mpidr 0x00000100)
+[   8.662717] <0> [I] [DSI2] Start DSI-0 Init, autoMode Enable: 0, ctrlMode: 0
+[   8.691081] <0> [I] [DSI2.CORE_MODE] DSI2 Core operating mode is set: 4
+[   8.708984] <0> [I] [gs-panel] panel:google-mtea, id:40a1a00a, rev:05010000
+[   8.710650] <0> [I] [DISP] display[0]:width:1344
+[   8.711863] <0> [I] [DISP] display[0]:height:2992
+[   8.896245] <0> [E] PSCI CPU_ON failed for CPU 1: -6
+[   8.897513] <0> [I] Activating CPU 2 (mpidr 0x00000200)
+[   9.127016] <0> [E] PSCI CPU_ON failed for CPU 2: -6
+[   9.128289] <0> [I] Activating CPU 3 (mpidr 0x00000300)
+[   9.357490] <0> [E] PSCI CPU_ON failed for CPU 3: -6
+[   9.358750] <0> [I] Activating CPU 4 (mpidr 0x00000400)
+[   9.587956] <0> [E] PSCI CPU_ON failed for CPU 4: -6
+[   9.589223] <0> [I] Activating CPU 5 (mpidr 0x00000500)
+[   9.818411] <0> [E] PSCI CPU_ON failed for CPU 5: -6
+[   9.819663] <0> [I] Activating CPU 6 (mpidr 0x00000600)
+[  10.048871] <0> [E] PSCI CPU_ON failed for CPU 6: -6
+[  10.050150] <0> [I] Activating CPU 7 (mpidr 0x00000700)
+[  10.279372] <0> [E] PSCI CPU_ON failed for CPU 7: -6
+[  10.280593] <0> [I] Barrier arrive cpu 0, remaining count 0
+[  10.282026] <0> [I] Invalidate AP RAM regions
+[  10.283115] <0> [I] Flushing caches on cpu 0.
+[  12.287830] <0> [E] PSCI CPU_OFF timed out for CPU 1
+[  14.292298] <0> [E] PSCI CPU_OFF timed out for CPU 2
+[  16.296797] <0> [E] PSCI CPU_OFF timed out for CPU 3
+[  18.301301] <0> [E] PSCI CPU_OFF timed out for CPU 4
+[  20.305785] <0> [E] PSCI CPU_OFF timed out for CPU 5
+[  22.310289] <0> [E] PSCI CPU_OFF timed out for CPU 6
+[  24.312763] <0> [E] PSCI CPU_OFF timed out for CPU 7
+[  24.314002] <0> [E] Not all secondary CPUs are off
+[  24.315094] <0> [I] [CDD] CDD DEBUG INFO START
+S2M status: Blocked by PD
+LCS state is PRODUCTION
+PD status: disabled
+PD debug vector: 00000000000000000000000000000000
+PD scandump - bmsm_scan_en      = 0
+PD scandump - gsa_scan_en       = 0
+PD scandump - cpm_scan_en       = 0
+PD scandump - cpu_scan_en       = 0
+PD scandump - gpu_scan_en       = 0
+PD scandump - tpu_scan_en       = 0
+PD scandump - aoc_scan_en       = 0
+PD scandump - gdmc_scan_en      = 0
+PD scandump - dsp_scan_en       = 0
+PD scandump - isp_scan_en       = 0
+PD scandump - media_scan_en     = 0
+PD scandump - hsio_s_scan_en    = 0
+PD scandump - hsio_n_scan_en    = 0
+PD scandump - mem_scan_en       = 0
+PD scandump - gmc_ns_en         = 0
+PD scandump - gmc_s_en          = 0
+PD scandump - gmc_gsa_en        = 0
+PD scandump - gmc_scan_en       = 0
+PD scandump - fabsys_scan_en    = 0
+PD scandump - fabstby_scan_en   = 0
+PD scandump - fabrt_scan_en     = 0
+PD scandump - fabmm_scan_en     = 0
+PD scandump - fabhbw_scan_en    = 0
+PD scandump - tcu_scan_en       = 0
+PD scandump - other_scan_en     = 0
+PD scandump - dft_scandump_mode = 0
+PD scandump - sw_use_0          = 0
+PD scandump - disabled (0/27)
+cdd_prepare_cpu_contexts_and_csrs: scandump preparation is not done
+EHLD core status
+Core0:  (No Lockup)
+Core1:  (No Lockup)
+Core2:  (No Lockup)
+Core3:  (No Lockup)
+Core4:  (No Lockup)
+Core5:  (No Lockup)
+Core6:  (No Lockup)
+Core7:  (No Lockup)
+Core reg status and PC:
+       /- Power state  - +:On -:Off
+       |/- Recorded by - P:panic R:regdump S:scan2mem _:none
+       ||/- IRQ        - O:enabled X:disabled _:n/a
+       |||/- FIQ       - O:enabled X:disabled _:n/a
+core#  ||||
+  0    -POO PC=0xffffc59f4112f280 ESR_EL1=0x56000000 EL1
+  1    -POO PC=0xffffc59f4112f280 ESR_EL1=0x56000000 EL1
+  2    -POO PC=0xffffc59f41cdba10 ESR_EL1=0x56000000 EL1
+  3    -POO PC=0xffffc59f418be420 ESR_EL1=0x56000000 EL1
+  4    -POO PC=0xffffc59f425a7f44 ESR_EL1=0x56000000 EL1
+  5    -POO PC=0xffffc59f41f9b284 ESR_EL1=0x56000000 EL1
+  6    +POO PC=0xffffc59f4152b4c4 ESR_EL1=0xf2000800 EL1
+  7    -POO PC=0xffffc59f41f9b284 ESR_EL1=0x56000000 EL1
+Scandump CPM cpu contexts: not available because sswrp cpm block is not prepared
+Scandump PPU registers: not available because sswrp cpu block is not prepared
+PSCI Breadcrumbs(v3.0):
+Core0: 774f / 400f
+Core1: 774f / 450f
+Core2: 774f / 450f
+Core3: 774f / 450f
+Core4: 774f / 450f
+Core5: 774f / 450f
+Core6: 774f / 450f
+Core7: 774f / 450f
+Backtrace Core 0
+PC: UNKNOWN+0x0 <FFFFC59F4112F280>
+LR: UNKNOWN+0x0 <FFFFC59F4112F27C>
+
+[<FFFFC59F4112F280>] UNKNOWN+0x0
+
+Backtrace Core 1
+PC: UNKNOWN+0x0 <FFFFC59F4112F280>
+LR: UNKNOWN+0x0 <FFFFC59F4112F27C>
+
+[<FFFFC59F4112F280>] UNKNOWN+0x0
+
+Backtrace Core 2
+PC: UNKNOWN+0x0 <FFFFC59F41CDBA10>
+LR: UNKNOWN+0x0 <D1EFC59F41CDAF4C>
+
+[<FFFFC59F41CDBA10>] UNKNOWN+0x0
+
+Backtrace Core 3
+PC: UNKNOWN+0x0 <FFFFC59F418BE420>
+LR: UNKNOWN+0x0 <24CFC59F418BE38C>
+
+[<FFFFC59F418BE420>] UNKNOWN+0x0
+
+Backtrace Core 4
+PC: UNKNOWN+0x0 <FFFFC59F425A7F44>
+LR: UNKNOWN+0x0 <FFFFC59F425A7E80>
+
+[<FFFFC59F425A7F44>] UNKNOWN+0x0
+
+Backtrace Core 5
+PC: UNKNOWN+0x0 <FFFFC59F41F9B284>
+LR: UNKNOWN+0x0 <FFFFC59F425DF318>
+
+[<FFFFC59F41F9B284>] UNKNOWN+0x0
+
+Backtrace Core 6
+PC: UNKNOWN+0x0 <FFFFC59F4152B4C4>
+LR: UNKNOWN+0x0 <FFFFC59F4152B1F8>
+
+[<FFFFC59F4152B4C4>] UNKNOWN+0x0
+
+Backtrace Core 7
+PC: UNKNOWN+0x0 <FFFFC59F41F9B284>
+LR: UNKNOWN+0x0 <FFFFC59F425DF318>
+
+[<FFFFC59F41F9B284>] UNKNOWN+0x0
+
+[  24.318928] <0> [E] [LNXDBG] cdd_param is out of boundary
+Last AVB: avb_ret=OK
+Last AVB: avb_veritymode=enforcing
+Last AVB: avb_error_parts=
+[  24.319037] <0> GDMC ERROR tracepoints
+1217.253695: GSLC: BUS_RD_ERR_SYNDROME_3 0xb1a6df00
+1217.253697: GSLC: BUS_RD_ERR_SYNDROME_4 0xb
+1217.253698: GSLC: BUS_RD_ERR_SYNDROME_5 0x30057430
+1217.253699: GSLC: BUS_RD_ERR_SYNDROME_6 0xf44110
+1217.253700: GSLC: IRQ0 IRQ for Ch 0
+1217.253701: GSLC: IRQ0 ISR_OVF 0x8
+1217.254088: GSLC: IRQ0 IRQ for Ch 0
+1217.254089: GSLC: IRQ0 ISR 0x8
+1217.254091: GSLC: BUS_RD_ERR_SYNDROME_0 0x10010000
+1217.254092: GSLC: BUS_RD_ERR_SYNDROME_1 0x0
+1217.254093: GSLC: BUS_RD_ERR_SYNDROME_2 0x0
+1217.254094: GSLC: BUS_RD_ERR_SYNDROME_3 0xb1a6df00
+1217.254095: GSLC: BUS_RD_ERR_SYNDROME_4 0xb
+1217.254096: GSLC: BUS_RD_ERR_SYNDROME_5 0x30057430
+1217.254098: GSLC: BUS_RD_ERR_SYNDROME_6 0xf44110
+1218.036888: GSLC: IRQ0 IRQ for Ch 2
+1218.036889: GSLC: IRQ0 ISR 0x8
+1218.036890: GSLC: BUS_RD_ERR_SYNDROME_0 0x10010000
+1218.036892: GSLC: BUS_RD_ERR_SYNDROME_1 0x1
+1218.036893: GSLC: BUS_RD_ERR_SYNDROME_2 0x2
+1218.036894: GSLC: BUS_RD_ERR_SYNDROME_3 0xa1178200
+1218.036895: GSLC: BUS_RD_ERR_SYNDROME_4 0x0
+1218.036896: GSLC: BUS_RD_ERR_SYNDROME_5 0x30057430
+1218.036897: GSLC: BUS_RD_ERR_SYNDROME_6 0xf44710
+1218.799869: Crash reset: config flag 0x0, CDD reason 0xbaba
+[  24.320025] <0> GDMC INFO tracepoints
+1218.810202: clk_stop_ack_l 0x8fdaa782
+1218.810204: clk_stop_l 0x8ffebf82
+1218.810205: clk_stop_ack_h 0xf
+1218.810206: clk_stop_h 0xf
+1218.810208: clk_stop_ack_l failed 0x241800
+1218.810209: clk_stop_ack_h failed 0x0
+1218.810210: Crash Reset: Watchdog prep trigger
+1218.810211: Crash Reset: Waiting for prep_trigger to finish ...
+1218.810213: Crash Reset: Freeze DDR PHY IOs
+1218.842357: Crash Reset: Clock stop - Stage 2
+1218.842358: Crash Reset: Waiting for stage2 clk_stop to finish
+1218.846099: Crash Reset: Clock stop - Stage 3
+1218.846100: Crash Reset: Waiting for stage3 clk_stop to finish
+1218.849842: Crash Reset: Set GRM Reset Reason to  3
+1218.849843: Crash Reset: Trigger warm reset
+[  24.320530] <0> CPM INFO TRACEPOINTS
+1218.798256: do_sre 1772801
+1218.798294: do_sre 1773057
+1218.798332: do_sre 1773313
+1218.798347: do_sre 1773569
+1218.798352: do_sre 1773825
+1218.798355: sre_rstore_stop 6912
+1218.798417: LPBON:  1
+1218.798495: lpcm_set_op_lvl_async 2842
+1218.798506: start op lvl chg (0x[lpcm id][op lvl]): 6667
+1218.798507: LPCM_FREQ_CHG_START 0
+1218.798562: PC 1229021
+1218.798570: check_lpm_pf_state_update_complete 26
+1218.798600: op lvl changed 0
+1218.798601: check_op_lvl_update_timeout 26
+1218.798603: check_lpm_pf_state_update_complete 26
+1218.798614: LPCM_FREQ_CHG_STOP 0
+1218.798648: Changed op lvl (0x[lpcm id][op lvl]): 6667
+1218.798664: sre_rstore_start 1
+1218.798666: sre_rstore_stop 261
+1218.798727: LPBREQ_OFF:  27
+1218.798729: sre_save_start 6912
+1218.798730: do_sre 1769472
+1218.798734: do_sre 1769728
+1218.798736: do_sre 1769984
+1218.798738: do_sre 1770240
+1218.798739: do_sre 1770496
+1218.798741: do_sre 1770752
+1218.798743: do_sre 1771008
+1218.798744: do_sre 1771264
+1218.798746: do_sre 1771520
+1218.799001: do_sre 1771776
+1218.799279: do_sre 1772032
+1218.799389: do_sre 1772288
+1218.799499: do_sre 1772544
+1218.799609: do_sre 1772800
+1218.799719: do_sre 1773056
+1218.799830: do_sre 1773312
+1218.799870: do_sre 1773568
+1218.799875: do_sre 1773824
+1218.799878: sre_save_stop 27
+1218.799893: p_state_sync_with_comp 1703937
+1218.799909: Started p state change (0x[lpcm id][psm][p state]): 1703937
+1218.799945: Chg p state (0x[lpcm id][psm][p state]): 1703937
+1218.799953: lpcm_teardown 27
+1218.799954: lpcm_teardown complete 27
+1218.799984: dvfsmon 327684
+1218.800001: dvfsmon 393220
+1218.800015: sre_save_start 6913
+1218.800017: sre_save_stop 27
+1218.800119: LPBOFF:  27
+[  24.321995] <0> CPM ERROR TRACEPOINTS
+853.099085: thermServ 65568
+869.689701: thermServ 720900
+879.858088: thermServ 720900
+890.785393: thermServ 720900
+896.385204: thermServ 720900
+927.979263: thermServ 720900
+979.382514: ip_busy 327681
+992.948975: ip_busy 327681
+1045.725024: Fabstby SWPG trigger:  0
+1066.949661: thermServ 65539
+1068.350884: Fabstby SWPG trigger:  0
+1076.880455: Fabstby SWPG trigger:  0
+1085.383636: thermServ 65539
+1086.745240: Fabstby SWPG trigger:  0
+1088.123059: thermServ 65539
+1092.302433: Fabstby SWPG trigger:  0
+1092.349574: thermServ 65539
+1093.230868: Fabstby SWPG trigger:  0
+1093.349835: thermServ 65539
+1094.226101: Fabstby SWPG trigger:  0
+1094.358839: thermServ 65539
+1095.238039: Fabstby SWPG trigger:  0
+1095.389612: thermServ 65539
+1096.247516: Fabstby SWPG trigger:  0
+1096.389618: thermServ 65539
+1097.247084: Fabstby SWPG trigger:  0
+1097.399201: thermServ 65539
+1098.264826: thermServ 65539
+1099.118244: Fabstby SWPG trigger:  0
+1099.430153: thermServ 65539
+1100.296609: Fabstby SWPG trigger:  0
+1100.473125: Fabstby SWPG trigger:  0
+1104.733524: thermServ 65539
+1105.291920: Fabstby SWPG trigger:  0
+1109.341950: thermServ 65539
+1109.924968: Fabstby SWPG trigger:  0
+1112.106550: thermServ 65539
+1112.703437: Fabstby SWPG trigger:  0
+1128.748629: Fabstby SWPG trigger:  0
+1128.781637: Fabstby SWPG trigger:  0
+1129.009444: Fabstby SWPG trigger:  0
+1129.321705: thermServ 65539
+1151.064764: thermServ 720900
+1162.652564: ip_busy 327681
+1192.350784: Fabstby SWPG trigger:  0
+1192.827799: Fabstby SWPG trigger:  0
+1193.453895: Fabstby SWPG trigger:  0
+1193.480725: Fabstby SWPG trigger:  0
+1193.589652: thermServ 65539
+1218.793609: thermServ 65568
+[  24.324425] <0> [I] [LNXDBG] build info set by kernel
+RAMDUMP_MSG.txt:
+  reset message: KP: Oops - BUG: Fatal exception: comm:kswapd0 PC:evict+0x4e0/0x504 LR:evict+0x214/0x504
+  UUID: 37ac8fa7-ba00-3747-b991-ac37000000e8
+  last kernel version: 6.6.116-android15-8-g8013590a2ad3
+  aosp kernel version: 6.6.116-android15-8-g91416c60573c-4k
+  build: google/mustang/mustang:16/BP4A.251205.006/2025121201:user/release-keys
+  DEV_STAT: 
+    Audio : 0 BT : 0 Camera : 0 Charger : 2 
+    Display : 400 FP : 0 GPS : 0 Modem : 4 
+    Sensor : 0 USB : 0 VPU : 8 WIFI : 1 
+  RST_STAT: 0x3 - Fatal Error SW
+  Reboot reason: 0xbaba - Kernel PANIC
+  Reboot mode: 0x0 - normal
+Error: empty or corrupted eagleEye bootloader message.
+Unable to read flood entries in misc. Error code: -2flood control {hit: false, skip: false}
+[  24.325425] <0> [I] [CDD] CDD DEBUG INFO END
+[  24.325451] <0> [I] [CDD] -------------------- CDD LOGS END --------------------
+
+Reboot Info:
+  RST_STAT: 0x0 - Cold Reset
+  Reboot reason: 0xbaba - Kernel PANIC
+  Reboot mode: 0x0 - normal
+[   1.659810] <0> [I] [FUSE] Device secure-boot state, PRODUCTION, Device fuse-state, PROD 
+[   1.659864] <0> [I] LK build date: Nov  4 2025, time: 04:21:45
+[   1.659903] <0> [I] BL version: deepspace-16.4-14378951
+[   1.659938] <0> [I] BL type: official build
+starting app pixel_loader
+[   1.660354] <0> [I] [PXL] sota: empty signature.
+[   1.660391] <0> [I] [PXL] AB Decision: active slot boot ok
+[   1.660428] <0> [I] [PXL] AB Decisions: 00000000
+[   1.660549] <0> [I] [PXL] boot voltage threshold=3480mV
+[   1.660905] <0> [I] [PXL] bootloader message:
+[   1.660938] <0> [I] set reboot mode: 0x0.
+[   1.661074] <0> [I] [PXL] boot voltage threshold=3400mV
+[[     1 .1746068.746069] <] <0> 1> [I] [I] [AVB] [AND] boot_state: using init_boot ramdisk
+160000:20251200:20251205[   1.746125
+] <1> [I] [AND] using vendor_kernel_boot ramdisk
+[   1.746185] <1> [I] [AND] kernel: addr:0xffff0000ae411000, size:12b9a05
+[   1.749686] <0> [I] [AND] vendor kernel ramdisk copy
+[   1.749718] <0> [I] [AND] ramdisk dst addr: 0xffff000086000000 src addr: 0xffff0000b7d31000 size: 0x51817f(5341567)
+[   1.749778] <0> [I] [AND] padding prepended: 0
+[   1.750580] <0> [I] [AND] vendor ramdisk copy
+[   1.750608] <0> [I] [AND] ramdisk dst addr: 0xffff00008651817f src addr: 0xffff0000b3d31000 size: 0x17211c8(24252872)
+[   1.750669] <0> [I] [AND] padding prepended: 17
+[   1.754006] <0> [I] [AND] ramdisk copy
+[   1.754031] <0> [I] [AND] ramdisk dst addr: 0xffff000087c39358 src addr: 0xffff0000b2411000 size: 0x285d9e(2645406)
+[   1.754091] <0> [I] [AND] padding prepended: 8
+[   1.754502] <0> [I] [AND] Ramdisk load size with padding: 32239870
+[   1.755652] <0> [I] [DTBO] rev: 00005.00.00
+[   1.756792] <0> [I] [DTBO] rev: 00005.01.00
+[   1.756819] <0> [I] [DTBO] SOC DTB: index:1
+[   1.756848] <0> [I] [DTBO] DTBO match: id 0x70506, rev 0x10000
+[   1.783278] <0> [I] [AND] dpm not merged
+[   1.783386] <1> [I] [AND] kernel: total_time:37
+[   1.786052] <0> [I] [AND] MTE S: 1, NS: 1, tag base: 0xbe0f83000
+[   1.824159] <0> [I] current power on source: 0
+[   1.824210] <0> [W] Power on source from PMIC (0) is unknown
+[   1.824250] <0> [I] [AND] bootmode:
+[   1.824289] <0> [I] [AND] DDR size: 16GiB
+[   1.824315] <0> [I] [AND] DDR Manufacturer: Samsung
+[   1.824495] <1> [I] [AND] ro.misctrl.16kb_before=0
+[   1.824532] <1> [I] [AND] console is disabled
+[   1.824669] <1> [I] [BOOT] secure dram base 0xf7000000, size 0x8e00000
+[   1.833143] <1> [I] [FDT] device: /reserved-memory/s2m@c0000000 disabled ret=0
+[   1.833371] <1> [I] [FDT] device: /reserved-memory/coresight_trace@8b300000 disabled ret=0
+[   1.833600] <1> [I] [FDT] device: /reserved-memory/log_kevents@90200000 disabled ret=0
+[   1.835487] <1> [I] [FDT] device: /uart@db61000 disabled ret=0
+[   1.837366] <1> [W] [BOOT] ufs device-tree clocks already exist, will skip ref_clk addition
+[   1.837421] <1> [I] [DPM] dpm(tp_dram_enable) 0x0 => 0
+[   1.838717] <1> [I] [FDT] device: /cpm/cpm_tracepoint disabled ret=0
+[   1.838935] <1> [I] [FDT] device: /reserved-memory/cpm_tracepoint_buff disabled ret=0
+[   1.839183] <1> [I] [FDT] device: /reserved-memory/cpm_tracepoint_ipc_dma disabled ret=0
+[   1.839419] <1> [I] [FDT] device: /reserved-memory/cap_tracepoint_buff disabled ret=0
+invalid bt_mode msg data
+[   1.841562] <0> [W] [LGA] Unknown event 0x42564150
+[   1.847999] <1> [I] [FDT] device: /reserved-memory/gvdu_dma_region disabled ret=0
+[   1.848076] <1> [I] [DPM] dpm(gslc_dump) 0x0 => 0
+[   1.848108] <1> [I] [DPM] dpm(apc_cache_dump) 0x0 => 0
+[   1.848146] <1> [W] [LGA] Unknown event 0x52444e41
+[   1.861706] <1> [I] [AND] ro.boot.hardware.cpu.pagesize=4096
+[   1.869458] <1> [I] disabling CPM tracepoint DRAM
+[   1.871012] <1> [I] [MTE] MTE cmdline override ON
+invalid memtag msg data
+invalid memtag msg data
+invalid bt_mode msg data
+[   1.895336] <1> [I] [AND] linux,initrd-start: 0x86000000, linux,initrd-end: 0x87ec009f
+[   1.900179] <1> [W] [LGA] Unknown event 0x52444e44
+[   1.927815] <1> [E] [AVB] avb_property(com.android.build.microdroid-vendor.root_digest): not found
+[   1.927874] <1> [W] [PKVM_PVMFW] failed to get microdroid vendor hashtree digest from avb property, skip appending value
+[   1.928838] <1> [W] [PKVM_PVMFW] no avf debug policy, because dpm is NULL
+[   1.937783] <1> [I] current power on source: 0
+[   1.937813] <1> [W] Power on source from PMIC (0) is unknown
+[   1.937850] <1> [W] [LGA] Unknown event 0x52444e45
+[  11.983142] <1> [I] [A/B] slot data a: 0x00000302
+[  11.983177] <1> [I] [A/B] slot data b: 0x00000602
+
+Boot info:
+Last boot reason: kernel_panic
